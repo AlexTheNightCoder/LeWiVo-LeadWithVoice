@@ -4,7 +4,7 @@
 
 ## Try LeWiVo
 
-Open Web Application: URL Link. 
+Open Web Application: (https://alexthenightcoder.github.io/LeWiVo-LeadWithVoice/). 
 
 
 ## Current Project Status
