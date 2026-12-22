@@ -180,6 +180,7 @@ generateChordsButton.addEventListener("click", () => {
             displayChordResults(currentProgression);
             chordsToChooseFrom = generateChords(chord, scaleCreated, chordsCreated);
             displayChordOptions(chordsToChooseFrom, scaleCreated);
+            selectedChord = null;
             
     } else {
         errorBoxLeft.textContent = "Error: not all values required are selected!"
@@ -233,6 +234,7 @@ removeLastButton.addEventListener("click", () => {
             chordsCreated = createChords(scaleCreated, modeChosen, includeSus);
             chordsToChooseFrom = generateChords(chord, scaleCreated, chordsCreated);
             displayChordOptions(chordsToChooseFrom, scaleCreated);
+            selectedChord = null;
         }
 
     }
